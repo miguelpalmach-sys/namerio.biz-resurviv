@@ -1606,9 +1606,7 @@ export class Player extends GameObject {
             this.speed *= 1.15;
             this.diagonalSpeed *= 1.15;
         }
-        if (this.shooting) {
-            this.speed *= 0.5;
-            this.diagonalSpeed *= 0.5;
+        
         }
         if (this.reviveState == 1){
             this.speed *= 0.5;
